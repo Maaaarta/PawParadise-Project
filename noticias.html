@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - Paw Paradise</title>
+    <link rel="stylesheet" href="CSS/noticias.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="IMG/logo1.png">
+</head>
+<body>
+    <header class="noticias-header">
+        <h1 class="titulo">Noticias de Paw Paradise</h1>
+        <nav>
+            <a href="index.html" class="volverinicio">Tornar a l'inici</a>
+        </nav>
+    </header>
+    <main id="noticias-container">
+        <!-- Aquí se mostrarán las noticias -->
+    </main>
+    <footer>
+        <p>Per a més informació, contacten's a <u>pawparadise@xtec.cat</u> desde la nostra <a href="contacte.html">web</a> o via mail, o si vols estar més actualitzat, estiguis atent a les nostres xarxes socials:  
+            <a href="https://www.facebook.com/?locale=ca_ES">Facebook</a> | <a href="https://www.instagram.com/accounts/login/">Instagram</a> | <a href="https://x.com/i/flow/login?mx=2">Twitter</a>
+            <p>&copy; 2024 Paw Paradise.</p>
+        </p>
+    </footer>
+
+    <script>
+       document.addEventListener("DOMContentLoaded", function() {
+    // Contenedor donde se mostrarán las noticias
+    const noticiasContainer = document.getElementById("noticias-container");
+
+    // Cargar y procesar el archivo XML
+    fetch("noticias.xml")
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("Error al cargar el archivo XML");
+            }
+            return response.text();
+        })
+        .then(xmlText => {
+            const parser = new DOMParser();
+            const xmlDoc = parser.parseFromString(xmlText, "application/xml");
+
+            // Extraer las noticias del XML
+            const noticias = xmlDoc.getElementsByTagName("noticia");
+            for (let noticia of noticias) {
+                const tituloTag = noticia.getElementsByTagName("titulo")[0];
+                const enlace = tituloTag.getElementsByTagName("a")[0]; // Extraer enlace si existe
+                const titulo = enlace ? enlace.textContent : tituloTag.textContent;
+                const url = enlace ? enlace.getAttribute("href") : "#"; // Usar "#" si no hay enlace
+                const fecha = noticia.getElementsByTagName("fecha")[0].textContent;
+                const contenido = noticia.getElementsByTagName("contenido")[0].textContent;
+
+                // Crear un elemento HTML para mostrar cada noticia
+                const noticiaDiv = document.createElement("div");
+                noticiaDiv.className = "noticia";
+                noticiaDiv.innerHTML = `
+                    <h2><a href="${url}" target="_blank">${titulo}</a></h2>
+                    <p><strong>Fecha:</strong> ${fecha}</p>
+                    <p>${contenido}</p>
+                    <hr>
+                `;
+
+                // Agregar la noticia al contenedor
+                noticiasContainer.appendChild(noticiaDiv);
+            }
+        })
+        .catch(error => {
+            console.error("Error al procesar el archivo XML:", error);
+        });
+});
+
+    </script>
+</body>
+</html>

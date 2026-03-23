@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+    <xsl:output method="html" encoding="UTF-8" indent="yes"/>
+    <xsl:template match="/">
+        <html>
+            <head>
+                <title><xsl:value-of select="noticias/titulo"/></title>
+                <style>
+                    body {
+                        font-family: Arial, sans-serif;
+                        margin: 20px;
+                        background-color: #f9f9f9;
+                    }
+                    h1 {
+                        color: #2c3e50;
+                    }
+                    .noticia {
+                        border-bottom: 1px solid #ccc;
+                        margin-bottom: 15px;
+                        padding-bottom: 10px;
+                    }
+                    .noticia h2 {
+                        color: #3498db;
+                    }
+                    .noticia .fecha {
+                        font-size: 0.9em;
+                        color: #7f8c8d;
+                    }
+                </style>
+            </head>
+            <body>
+                <h1><xsl:value-of select="noticias/titulo"/></h1>
+                <xsl:for-each select="noticias/noticia">
+                    <div class="noticia">
+                        <h2><xsl:value-of select="titulo"/></h2>
+                        <p class="fecha"><xsl:value-of select="fecha"/></p>
+                        <p><xsl:value-of select="contenido"/></p>
+                    </div>
+                </xsl:for-each>
+            </body>
+        </html>
+    </xsl:template>
+</xsl:stylesheet>

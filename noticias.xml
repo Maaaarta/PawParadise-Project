@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="noticias.xsl"?>
+
+<noticias>
+    <titulo>Notícies de PawParadise</titulo>
+    <noticia>
+        <titulo>
+            <a href="https://pawparadise.com/campana-vacunacion">Campanya de vacunació gratuïta</a>
+        </titulo>
+        <fecha>2025-02-01</fecha>
+        <contenido>Vine amb la teva mascota! Oferim vacunació gratuïta aquest dissabte de 9 a 13 h.</contenido>
+    </noticia>
+    <noticia>
+        <titulo>
+            <a href="https://pawparadise.com/nueva-especialista-felinos">Nova especialista en felins</a>
+        </titulo>
+        <fecha>2025-01-20</fecha>
+        <contenido>Ens complau anunciar la incorporació de la Dra. Martínez, especialista en comportament felí.</contenido>
+    </noticia>
+    <noticia>
+        <titulo>
+            <a href="https://pawparadise.com/horario-verano">Horari especial a l'estiu</a>
+        </titulo>
+        <fecha>2025-01-15</fecha>
+        <contenido>Des de l'1 de febrer, obrim de dilluns a divendres de 8 a 20 h i dissabtes de 8 a 14 h.</contenido>
+    </noticia>
+    <noticia>
+        <titulo>
+            <a href="https://pawparadise.com/adopciones">Adopta un amic pelut</a>
+        </titulo>
+        <fecha>2025-02-10</fecha>
+        <contenido>Estem col·laborant amb refugis locals per trobar llar a més de 50 mascotes. Vine i coneix el teu nou millor amic!</contenido>
+    </noticia>
+    <noticia>
+        <titulo>
+            <a href="https://pawparadise.com/jornada-educativa">Jornada educativa: Cures per a la teva mascota</a>
+        </titulo>
+        <fecha>2025-02-15</fecha>
+        <contenido>El proper dissabte organitzem una jornada educativa per a propietaris de mascotes amb consells sobre salut i benestar.</contenido>
+    </noticia>
+    <noticia>
+        <titulo>
+            <a href="https://pawparadise.com/promocion-productos">Promoció especial en productes per a mascotes</a>
+        </titulo>
+        <fecha>2025-03-01</fecha>
+        <contenido>Durant tot el mes de març, obtén descomptes exclusius en els nostres productes per a mascotes.</contenido>
+    </noticia>
+</noticias>

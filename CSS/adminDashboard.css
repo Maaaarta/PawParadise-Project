@@ -1,0 +1,73 @@
+body {
+    font-family: "Edu AU VIC WA NT Hand", cursive !important;
+    background: url('../IMG/otoño.jpg') no-repeat center center fixed !important;
+    margin: 0 !important;
+    padding: 20px !important;
+}
+
+.container {
+    width: 90% !important;
+    max-width: 800px !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+    background: rgba(255, 255, 255, 0.3) !important;
+    padding: 20px !important;
+    border-radius: 5px !important;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1) !important;
+}
+
+h1 {
+    margin-bottom: 20px !important;
+    color: #641c00 !important;
+}
+
+table {
+    background-color: white;
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 0 auto !important;
+}
+
+table th, table td {
+    padding: 10px !important;
+    border: 1px solid #ddd !important;
+    border-radius: 4px;
+}
+
+table th {
+    background-color: #b64900 !important;
+    color: #fff !important;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9 !important;
+}
+
+/* Botón de eliminar */
+#eliminar {
+    background-color: #d12d3d !important;
+    border: none !important;
+    color: white !important;
+    padding: 8px 12px !important;
+    border-radius: 7% !important;
+    cursor: pointer !important;
+}
+
+#eliminar:hover {
+    background-color: #a31220 !important;
+}
+
+/* Botón de volver a incio */
+#volver {
+    background-color: #d68d2e !important;
+    border: none !important;
+    color: rgb(105, 51, 0) !important;
+    padding: 8px 12px !important;
+    border-radius: 7% !important;
+    cursor: pointer !important;
+    margin-left: 90%;
+}
+
+#volver:hover {
+    background-color: #ca7a02 !important;
+}
